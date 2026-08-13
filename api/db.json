@@ -22000,5 +22000,35 @@
         "bs": "envisioneer best-of-breed bandwidth"
       }
     }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "title": "Apple MacBook Pro 16 M5 Max 36GB 2TB SSD NOWY USA Zafoliowany",
+      "price": 16450,
+      "currency": "PLN",
+      "condition": "New - factory sealed",
+      "location": "Warszawa, Włochy",
+      "seller": "Aleksandr",
+      "pickupOnly": true,
+      "sourceUrl": "https://www.olx.pl/d/oferta/apple-macbook-pro-16-m5-max-36gb-2tb-ssd-nowy-usa-zafoliowany-CID99-ID1baDbC.html",
+      "description": "Fabrycznie nowy, zafoliowany MacBook Pro 16 sprowadzony z USA w oryginalnym opakowaniu Apple. Weryfikacja numeru seryjnego możliwa przed zakupem. Płatność gotówką, odbiór wyłącznie osobisty w Warszawie.",
+      "specs": {
+        "chip": "Apple M5 Max",
+        "cpuCores": 18,
+        "gpuCores": 32,
+        "ram": "36GB",
+        "storage": "2TB SSD",
+        "display": "16.2\" Liquid Retina XDR",
+        "color": "Silver",
+        "keyboard": "US",
+        "ports": [
+          "Thunderbolt 5",
+          "HDMI",
+          "SDXC",
+          "MagSafe 3"
+        ]
+      }
+    }
   ]
 }

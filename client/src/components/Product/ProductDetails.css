@@ -1,0 +1,47 @@
+.ProductDetails--container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.ProductDetails--header {
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.ProductDetails--price {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1976d2;
+  margin: 0.5rem 0;
+}
+
+.ProductDetails--tags {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.ProductDetails--main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.ProductDetails--specs,
+.ProductDetails--info {
+  flex: 1 1 320px;
+}
+
+.ProductDetails--specs ul,
+.ProductDetails--info ul {
+  list-style: none;
+  padding: 0;
+  line-height: 1.9;
+}
+
+.ProductDetails--description {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+}

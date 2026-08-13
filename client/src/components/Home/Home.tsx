@@ -17,6 +17,14 @@ const Home = () => {
         >
           Go to users page
         </Button>
+        <Button
+          onClick={() => {
+            navigate(`/products`);
+          }}
+          variant="text"
+        >
+          Go to products page
+        </Button>
       </header>
     </div>
   );
